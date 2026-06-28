@@ -1,0 +1,475 @@
+/* =========================================
+   FLEX GYM - PREMIUM CSS (PART 1)
+========================================= */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+
+    --bg:#0b0b0b;
+    --card:#171717;
+    --gold:#d4af37;
+    --red:#ff3b3b;
+    --white:#ffffff;
+    --gray:#c9c9c9;
+    --transition:.4s ease;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    color:var(--white);
+    overflow-x:hidden;
+    line-height:1.6;
+
+}
+
+img{
+
+    width:100%;
+    display:block;
+
+}
+
+section{
+
+    padding:90px 10%;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+/* ==========================
+        BUTTON
+========================== */
+
+.btn{
+
+    display:inline-block;
+    padding:14px 35px;
+    background:var(--gold);
+    color:#000;
+    border-radius:50px;
+    font-weight:600;
+    transition:var(--transition);
+
+}
+
+.btn:hover{
+
+    background:var(--red);
+    color:#fff;
+    transform:translateY(-5px);
+
+}
+
+.btn-outline{
+
+    display:inline-block;
+    padding:14px 35px;
+    border:2px solid var(--gold);
+    color:var(--gold);
+    border-radius:50px;
+    transition:.4s;
+
+}
+
+.btn-outline:hover{
+
+    background:var(--gold);
+    color:#000;
+
+}
+
+/* ==========================
+        NAVBAR
+========================== */
+
+header{
+
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:999;
+
+    background:rgba(0,0,0,.7);
+
+    backdrop-filter:blur(10px);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.navbar{
+
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:80px;
+
+}
+
+.logo{
+
+    font-size:2rem;
+    color:white;
+    font-weight:700;
+
+}
+
+.logo span{
+
+    color:var(--gold);
+
+}
+
+.nav-links{
+
+    display:flex;
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    color:white;
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--gold);
+
+}
+
+.menu-btn{
+
+    display:none;
+    font-size:30px;
+    cursor:pointer;
+
+}
+
+/* ==========================
+        HERO
+========================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+
+    background:url("assets/hero.jpg")
+    center/cover no-repeat;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.72);
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    max-width:800px;
+
+    z-index:5;
+
+}
+
+.hero h3{
+
+    color:var(--gold);
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1{
+
+    font-size:4rem;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+}
+
+.hero h1 span{
+
+    color:var(--gold);
+
+}
+
+.hero p{
+
+    color:var(--gray);
+
+    margin-bottom:40px;
+
+    font-size:18px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+/* ==========================
+        ABOUT
+========================== */
+
+.container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.about-image img{
+
+    border-radius:20px;
+
+}
+
+.about-content h2{
+
+    font-size:2.5rem;
+
+    margin-bottom:20px;
+
+    color:var(--gold);
+
+}
+
+.about-content p{
+
+    color:var(--gray);
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================
+        SECTION TITLE
+========================== */
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+    font-size:2.8rem;
+
+    color:var(--gold);
+
+}
+
+.section-title p{
+
+    color:var(--gray);
+
+}
+
+/* ==========================
+        SERVICES
+========================== */
+
+.service-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.service-card{
+
+    background:var(--card);
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    border:1px solid transparent;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:var(--gold);
+
+}
+
+.service-card i{
+
+    font-size:45px;
+
+    color:var(--gold);
+
+    margin-bottom:20px;
+
+}
+
+.service-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.service-card p{
+
+    color:var(--gray);
+
+}
+
+/* ==========================
+      MEMBERSHIP
+========================== */
+
+.pricing-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+}
+
+.price-card{
+
+    background:var(--card);
+
+    border-radius:20px;
+
+    text-align:center;
+
+    padding:45px 30px;
+
+    transition:.4s;
+
+}
+
+.price-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.price-card.active{
+
+    border:2px solid var(--gold);
+
+}
+
+.price-card h3{
+
+    color:var(--gold);
+
+    font-size:28px;
+
+}
+
+.price-card h1{
+
+    margin:20px 0;
+
+    font-size:50px;
+
+}
+
+.price-card span{
+
+    color:var(--gray);
+
+}
+
+.price-card ul{
+
+    margin:30px 0;
+
+}
+
+.price-card ul li{
+
+    margin:15px 0;
+
+}
